@@ -1,0 +1,4 @@
+interface:
+  display_name: "短视频导演与精剪"
+  short_description: "从故事动机到成片，按实际镜头诊断动作回退、切点跳跃和片尾停滞"
+  default_prompt: "用 $short-video-director 看这版粗剪，指出最影响理解的切点，并把这段修出一个可以播放的新版本。"

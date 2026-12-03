@@ -1,0 +1,4 @@
+interface:
+  display_name: "小说拆段与关键图"
+  short_description: "从小说拆出适合拍摄的剧情片段，决定何时切镜、该画哪些关键图"
+  default_prompt: "用 $novel-to-keyframes 将这章小说拆成剧情片段，给出每段时长、切镜理由和要画的关键图。"
